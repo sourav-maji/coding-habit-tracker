@@ -1,0 +1,37 @@
+{
+  "name": "coding-habit-tracker",
+  "displayName": "Coding Habit Tracker",
+  "description": "Tracks active coding time",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "main": "./out/extension.js",
+  "activationEvents": [
+    "*"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "coding-habit-tracker.showTodayStats",
+        "title": "Show Today Stats"
+      },
+      {
+        "command": "coding-habit-tracker.showWeeklyStats",
+        "title": "Show Weekly Stats"
+      },
+      {
+        "command": "coding-habit-tracker.resetStats",
+        "title": "Reset Stats"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "vscode:prepublish": "npm run compile"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/vscode": "^1.85.0"
+  }
+}
